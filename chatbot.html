@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Health Chat | HealthMind</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/chatbot.css">
+<script src="js/config.js"></script>
+<script src="js/chatbot.js" defer></script>
+</head>
+
+<body>
+<div class="app-shell">
+
+<aside class="sidebar">
+    <div class="brand">
+        <div class="brand-icon">✚</div>
+        <div>
+            <h2>HealthMind AI</h2>
+            <small>Health Intelligence</small>
+        </div>
+    </div>
+
+    <nav class="navigation">
+        <a href="index.html">▦ Overview</a>
+        <a class="active" href="chatbot.html">✧ AI Health Assistant</a>
+        <a href="symptoms.html">♡ Symptom Awareness</a>
+        <a href="diseases.html">✚ Disease Awareness</a>
+        <a href="prevention.html">♧ Prevention Advisor</a>
+        <a href="knowledge.html">▤ Knowledge Center</a>
+        <a href="agents.html">◉ Agent Center</a>
+        <a href="analytics.html">▥ Analytics</a>
+    </nav>
+</aside>
+
+<main class="main-content chat-layout">
+
+<header class="topbar">
+    <div>
+        <span class="eyebrow">GENERATIVE AI CONVERSATION</span>
+        <h1>AI Health Assistant</h1>
+    </div>
+
+    <div class="agent-status">
+        <span class="status-dot"></span>
+        AI Interface
+    </div>
+</header>
+
+<section class="chat-container">
+
+    <div class="chat-heading">
+        <div class="avatar large">AI</div>
+        <div>
+            <h2>HealthMind Intelligence</h2>
+            <p>Public Health Education Assistant</p>
+        </div>
+    </div>
+
+    <div id="chatMessages" class="chat-messages"
+         aria-live="polite">
+
+        <div class="message bot-message">
+            <strong>HealthMind AI</strong>
+            <p>
+                Welcome! I can help you understand common health
+                conditions, general symptoms, preventive healthcare
+                and healthy lifestyle habits.
+            </p>
+            <small>Educational information only.</small>
+        </div>
+
+    </div>
+
+    <div class="suggestions">
+        <button class="suggestion">Explain diabetes awareness</button>
+        <button class="suggestion">Healthy lifestyle habits</button>
+        <button class="suggestion">Common flu symptoms</button>
+    </div>
+
+    <form id="chatForm" class="chat-input-area">
+        <label class="sr-only" for="userMessage">Your health question</label>
+        <textarea id="userMessage"
+            placeholder="Ask your health education question..."
+            rows="2" maxlength="2000" required></textarea>
+
+        <button type="submit" id="sendButton">
+            Send ↑
+        </button>
+    </form>
+
+    <div class="disclaimer">
+        This assistant provides educational information only.
+        It does not diagnose or replace professional medical care.
+    </div>
+
+</section>
+</main>
+</div>
+</body>
+</html>
